@@ -61,4 +61,4 @@ Elixir 1.14+, Erlang/OTP 25+
 ## Links
 
 - [Documentatie](https://wesender.nl/docs/sdks/elixir)
-- [Issues](https://github.com/nljerry/wesender-elixir/issues)
+- [Issues](https://github.com/wesender/wesender-elixir/issues)

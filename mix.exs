@@ -10,7 +10,7 @@ defmodule Wesender.MixProject do
       package:     package(),
       deps:        deps(),
       docs:        [main: "Wesender"],
-      source_url:  "https://github.com/nljerry/wesender-elixir",
+      source_url:  "https://github.com/wesender/wesender-elixir",
     ]
   end
 
@@ -27,7 +27,7 @@ defmodule Wesender.MixProject do
     [
       name:        "wesender",
       licenses:    ["MIT"],
-      links:       %{"GitHub" => "https://github.com/nljerry/wesender-elixir",
+      links:       %{"GitHub" => "https://github.com/wesender/wesender-elixir",
                      "Docs"   => "https://wesender.nl/docs/sdks/elixir"},
       maintainers: ["WeSender"],
     ]
